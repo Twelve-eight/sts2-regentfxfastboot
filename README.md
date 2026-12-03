@@ -4,7 +4,7 @@
 
 > **English**: Conditional boot-stall fix for RegentFX. When loaded **before** RegentFX, skips RegentFX's synchronous startup preload (when RegentFX's `PreloadEffects` is enabled) and warms the same scene cache asynchronously during idle main-menu frames. Zero BaseLib dependency; never edits your `settings.save` or load order.
 
-- **Current Version**: `0.4.2`（rebuilt & verified against Slay the Spire 2 **`v0.114.0`**, `min_game_version: 0.111.0`）
+- **Current Version**: `0.4.2`（built & verified against Slay the Spire 2 **`v0.114.0`**; `min_game_version: 0.111.0` is retained from earlier releases and **has not been runtime-verified on pre-`0.114.0` hosts (`[U]`)** — players on older game builds should upgrade to `v0.114.0` if load issues occur）
 - **Steam Workshop**: [3799305611](https://steamcommunity.com/sharedfiles/filedetails/?id=3799305611)
 - **Runtime Dependencies**: 无（不依赖 BaseLib；配合 [RegentFX](https://steamcommunity.com/sharedfiles/filedetails/?id=3747497501) 使用，未安装时无副作用）
 
